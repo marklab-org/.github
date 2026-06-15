@@ -1,0 +1,87 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">MarkLab</title>
+  <desc id="desc">A black and white animated organization profile image for MarkLab.</desc>
+  <rect width="1200" height="520" rx="0" fill="#050505"/>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <g opacity="0.18">
+    <path d="M120 120H1080" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M120 400H1080" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M238 72V448" stroke="#FFFFFF" stroke-width="1"/>
+    <path d="M962 72V448" stroke="#FFFFFF" stroke-width="1"/>
+  </g>
+
+  <g opacity="0.28">
+    <path d="M180 260H1020" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="2 18">
+      <animate attributeName="stroke-dashoffset" values="0;-120" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M600 92V428" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="2 18">
+      <animate attributeName="stroke-dashoffset" values="0;120" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g transform="translate(276 112)">
+    <rect x="0" y="0" width="648" height="296" rx="0" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.5"/>
+    <rect x="24" y="24" width="600" height="248" rx="0" stroke="#FFFFFF" stroke-opacity="0.12"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#FFFFFF">
+      <text x="62" y="84" opacity="0.36">#</text>
+      <text x="100" y="84">Local notes</text>
+      <text x="62" y="128" opacity="0.36">-</text>
+      <text x="100" y="128" opacity="0.72">sync without surrendering the file</text>
+      <text x="62" y="172" opacity="0.36">-</text>
+      <text x="100" y="172" opacity="0.72">share a branch, keep the source</text>
+    </g>
+
+    <path d="M64 218H584" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <path d="M64 218H584" stroke="url(#fade)" stroke-width="2" stroke-linecap="round" stroke-dasharray="130 430">
+      <animate attributeName="stroke-dashoffset" values="560;0" dur="5.5s" repeatCount="indefinite"/>
+    </path>
+
+    <g>
+      <circle cx="486" cy="78" r="8" fill="#FFFFFF">
+        <animate attributeName="opacity" values="0.18;1;0.18" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="526" cy="78" r="8" fill="#FFFFFF" opacity="0.55">
+        <animate attributeName="opacity" values="0.55;0.15;0.55" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="566" cy="78" r="8" fill="#FFFFFF" opacity="0.25">
+        <animate attributeName="opacity" values="0.25;0.8;0.25" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <g transform="translate(120 92)">
+    <text x="0" y="0" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="82" font-weight="650" letter-spacing="0" fill="#FFFFFF">MarkLab</text>
+    <rect x="5" y="27" width="192" height="2" fill="#FFFFFF">
+      <animate attributeName="width" values="0;192;192;0" keyTimes="0;0.28;0.76;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(918 356)" opacity="0.9">
+    <path d="M0 0C42 0 42-42 84-42C126-42 126 0 168 0" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 12">
+      <animate attributeName="stroke-dashoffset" values="0;-52" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+    <circle cx="84" cy="-42" r="4" fill="#FFFFFF">
+      <animate attributeName="r" values="4;8;4" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.35;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="168" cy="0" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <g opacity="0.22" filter="url(#soft)">
+    <circle cx="920" cy="132" r="58" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
